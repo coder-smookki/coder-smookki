@@ -2,7 +2,7 @@
 
 # Kirill Ilyin
 
-**Fullstack Developer, Python**
+**Software Engineer**
 
 Saint Petersburg, Russia · +7 951 981-30-33<br />
 Remote preferred; hybrid or office in Saint Petersburg; open to relocation<br />
