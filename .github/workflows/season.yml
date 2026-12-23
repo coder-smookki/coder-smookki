@@ -1,0 +1,47 @@
+name: New Year theme
+
+# Switches the festive README on (December 1) and off (after January 12).
+# 21:10 UTC is 00:10 in Moscow; the second run covers a skipped one.
+on:
+  schedule:
+    - cron: "10 21 * * *"
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/season.py"
+      - "README.md"
+      - "assets/*.svg"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Apply the theme for today
+        run: python3 scripts/season.py
+
+      - name: Commit changes
+        run: |
+          git add -A README.md assets
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -c commit.gpgsign=false commit -m 'Update README.md'
+          git push origin HEAD:main
