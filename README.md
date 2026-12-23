@@ -5,17 +5,19 @@
 <p align="center"><b>Резюме по должностям</b></p>
 
 <p align="center">
-  <a href="cv/Kirill_Ilyin_CV_RU.pdf"><img src="assets/cv-software-engineer-ru.svg" width="196" height="38" alt="Резюме: Software Engineer, на русском" /></a>
-  <a href="cv/Kirill_Ilyin_AI_ML_Developer_RU.pdf"><img src="assets/cv-ai-ml-ru.svg" width="196" height="38" alt="Резюме: AI/ML Developer, на русском" /></a>
-  <a href="cv/Kirill_Ilyin_Fullstack_Developer_RU.pdf"><img src="assets/cv-fullstack-ru.svg" width="196" height="38" alt="Резюме: Fullstack Developer, на русском" /></a>
-  <a href="cv/Kirill_Ilyin_Backend_Developer_RU.pdf"><img src="assets/cv-backend-ru.svg" width="196" height="38" alt="Резюме: Backend Developer, на русском" /></a>
+  <a href="cv/Kirill_Ilyin_CV_RU.pdf"><img src="assets/cv-software-engineer-ru.svg" width="160" height="38" alt="Резюме: Software Engineer, на русском" /></a>
+  <a href="cv/Kirill_Ilyin_AI_ML_Developer_RU.pdf"><img src="assets/cv-ai-ml-ru.svg" width="160" height="38" alt="Резюме: AI/ML Developer, на русском" /></a>
+  <a href="cv/Kirill_Ilyin_Fullstack_Developer_RU.pdf"><img src="assets/cv-fullstack-ru.svg" width="160" height="38" alt="Резюме: Fullstack Developer, на русском" /></a>
+  <a href="cv/Kirill_Ilyin_Backend_Developer_RU.pdf"><img src="assets/cv-backend-ru.svg" width="160" height="38" alt="Резюме: Backend Developer, на русском" /></a>
+  <a href="cv/Kirill_Ilyin_Mobile_Developer_RU.pdf"><img src="assets/cv-mobile-ru.svg" width="160" height="38" alt="Резюме: Mobile Developer (Kotlin / Swift / Flutter), на русском" /></a>
 </p>
 
 <p align="center">
-  <a href="cv/Kirill_Ilyin_CV_EN.pdf"><img src="assets/cv-software-engineer-en.svg" width="196" height="38" alt="CV: Software Engineer, in English" /></a>
-  <a href="cv/Kirill_Ilyin_AI_ML_Developer_EN.pdf"><img src="assets/cv-ai-ml-en.svg" width="196" height="38" alt="CV: AI/ML Developer, in English" /></a>
-  <a href="cv/Kirill_Ilyin_Fullstack_Developer_EN.pdf"><img src="assets/cv-fullstack-en.svg" width="196" height="38" alt="CV: Fullstack Developer, in English" /></a>
-  <a href="cv/Kirill_Ilyin_Backend_Developer_EN.pdf"><img src="assets/cv-backend-en.svg" width="196" height="38" alt="CV: Backend Developer, in English" /></a>
+  <a href="cv/Kirill_Ilyin_CV_EN.pdf"><img src="assets/cv-software-engineer-en.svg" width="160" height="38" alt="CV: Software Engineer, in English" /></a>
+  <a href="cv/Kirill_Ilyin_AI_ML_Developer_EN.pdf"><img src="assets/cv-ai-ml-en.svg" width="160" height="38" alt="CV: AI/ML Developer, in English" /></a>
+  <a href="cv/Kirill_Ilyin_Fullstack_Developer_EN.pdf"><img src="assets/cv-fullstack-en.svg" width="160" height="38" alt="CV: Fullstack Developer, in English" /></a>
+  <a href="cv/Kirill_Ilyin_Backend_Developer_EN.pdf"><img src="assets/cv-backend-en.svg" width="160" height="38" alt="CV: Backend Developer, in English" /></a>
+  <a href="cv/Kirill_Ilyin_Mobile_Developer_EN.pdf"><img src="assets/cv-mobile-en.svg" width="160" height="38" alt="CV: Mobile Developer (Kotlin / Swift / Flutter), in English" /></a>
 </p>
 
 <p align="center">
@@ -26,7 +28,7 @@
 
 ## Кирилл Ильин
 
-**Software Engineer · AI/ML · Fullstack · Backend**<br />
+**Software Engineer · AI/ML · Fullstack · Backend · Mobile**<br />
 Санкт-Петербург, Россия
 
 Пишу бэкенд на Python, собираю AI-системы, выпускаю мобильные приложения и делаю игры. Работаю в **[АО «Газстройпром»](https://gsprom.ru/)**. Сооснователь **[F-Rent](https://f-rent.ru/)**. Веду продукт целиком: от бизнес-логики и интеграций до интерфейса и релиза.
