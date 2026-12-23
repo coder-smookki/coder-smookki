@@ -65,11 +65,14 @@
 | :--- | :--- |
 | **[MAKE A ERROR](https://github.com/coder-smookki/Godot-GameJam-Voenmeh-2026)** | Сюжетная 2D-игра: вирус 404 в корпусе, пять этажей с боссами, пять концовок. Godot 4, GDScript, сборки для Windows и macOS. 1-е место на Godot GameJam Военмех 2026. |
 | **[Сквор](https://github.com/coder-smookki/Transcriptor-NuclearHack-2026)** | Расшифровка разговоров на Android без сети: текст, говорящие, временные метки и протокол. 1-е место на Nuclear IT Hack 2026. |
+| **[Прилив](https://github.com/coder-smookki/GUAP_Hackathon_2026)** | ЭЭГ превращается в видео и звук; мой вклад - демостенд и визуализация. Next.js, TypeScript. Хакатон NeuroArt, ГУАП, 2026. |
+| **[Transit Lab](https://github.com/coder-smookki/Telemetry-Hantathon-2026)** | Контроль автобусных рейсов по ГЛОНАСС/GPS: сходы с трассы и объяснимый вердикт. Go, PostgreSQL, NATS. Хантатон 2026. |
 | **[КСТ Визор](https://github.com/coder-smookki/AIst-CyberHack102)** | AR-помощник обходчика оборудования: распознавание узлов и дефектов в реальном времени, датчики, правила и отчёты. Flutter, FastAPI, ONNX. Кибер 102, 2026. |
 | **[AIst](https://github.com/coder-smookki/GSP-Project-AIst)** | ИИ-поиск по корпоративным регламентам на собственных серверах. 1-е место в IT-направлении PRO СТРОЙ 4.0. |
 | **[Подбор контрагентов](https://github.com/coder-smookki/RLT.hack-404LossNotFound)** | Подбор поставщиков для закупок: гибридный поиск и ранжировщик nnPU35. 6-е место из 19 на RLT.hack 2026. |
 | **[ДомПульс](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon-2026)** | Mini App и бот в MAX для обращений жильцов: отчёт о работах связан с конкретными пунктами. Хакатон VK Education и MAX 2026. |
 | **[Habit+](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon-2025)** | Мини-приложение и бот в MAX: персонаж растёт за задачи, цели и «Помодоро». Хакатон VK Education и MAX 2025. |
+| **[Подъёмный кран](https://github.com/coder-smookki/OpenGL-3D-Crane-Scene)** | 3D-сцена без движка: тени, отражения, смена дня и ночи. C++17, OpenGL 3.3, GLSL. |
 | **[PyGame-DOOM-1993](https://github.com/coder-smookki/PyGame-DOOM-1993)** | 2.5D-шутер на Python: ray casting, текстуры, спрайты, коллизии и звук. |
 | **[SMK Dealership](https://github.com/coder-smookki/website-dealership)** | Веб-платформа автосалона: объявления, модерация, заявки и панель управления. |
 | **[SSD / Видеоконференции](https://github.com/coder-smookki/Hackathon-SSD-2024)** | Платформа видеосвязи с входом через Telegram WebApp. 2-е место на Хантатоне-2025. |

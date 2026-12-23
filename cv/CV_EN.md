@@ -35,7 +35,7 @@ Python and backend are my core; I also build AI systems, mobile apps with Kotlin
 - Integrated T-Bank online payment processing and a cash-register system for fiscal receipts. Released the app on the App Store and RuStore in May 2026.
 - Set up the team's GitHub workflow: branches, code reviews, GitHub Actions CI/CD and automated tests.
 
-**Stack:** Python, MySQL, Kotlin, Swift, Java, JavaScript, Docker, GitHub Actions.
+**Stack:** Python, FastAPI, SQLAlchemy, MySQL, Redis, React, TypeScript, Kotlin, Swift, SwiftUI, Java, JavaScript, Docker, GitHub Actions.
 
 ### IT Specialist / TANA HOMITZ
 
@@ -76,6 +76,22 @@ Python and backend are my core; I also build AI systems, mobile apps with Kotlin
 - Mentored 8 teams: problem definition, architecture, code reviews and preparation for project presentations.
 
 ## Hackathons and Case Competitions
+
+### NeuroArt / Demo Stand and Visualisation
+
+**December 2026** · GUAP, Saint Petersburg · Team AIst · [GitHub](https://github.com/coder-smookki/GUAP_Hackathon_2026)
+
+Priliv turns EEG into video and sound: alpha and beta rhythms control a wave and a chord. I built the demo stand, the visualisation and the deployment; Arina Vasilyeva did the models and data processing.
+
+**Stack:** Next.js, React, TypeScript, Zustand, Docker, Caddy.
+
+### Khantathon 2026 / Developer
+
+**November 2026** · Team KAI · "Telematics simulator" case · [GitHub](https://github.com/coder-smookki/Telemetry-Hantathon-2026)
+
+Transit Lab checks a bus's GLONASS/GPS track against its route, stops and timetable, finds route deviations and gives each trip a pass or fail verdict with reasons.
+
+**Stack:** Go, chi, PostgreSQL, NATS, TypeScript, Playwright, Docker.
 
 ### Godot GameJam Voenmeh 2026 / Developer / First Place
 
@@ -172,7 +188,7 @@ Implemented URL and QR code checks using VirusTotal and custom XSS checks. Award
 
 **2026 - Present** · Open source · Apache-2.0 · [GitHub](https://github.com/Funora-Develop/Funora)
 
-Designing the specification and Python reference implementation. Shared contracts for models, events and errors; common test vectors across SDKs. A consistent model: `Client`, services, events, router and filters. Planned implementations include TS/JS, Java, .NET, C++ and C. The project is in the design stage; no package has been released yet.
+Designing the specification and Python reference implementation. Shared contracts for models, events and errors; common test vectors across SDKs. A consistent model: `Client`, services, events, router and filters. Planned implementations include TS/JS, Java, .NET, C++ and C. The project is a draft: 33 operations work in the Python version, and no package has been released yet.
 
 ### Habit+ / Mini App and Bot in MAX
 
@@ -192,11 +208,17 @@ Developing a cross-platform Flutter app. Screens and automatic wallet creation a
 
 Completed a developer test assignment and received a job offer.
 
+### Tower Crane / OpenGL 3D Scene
+
+**November 2026** · Coursework · [GitHub](https://github.com/coder-smookki/OpenGL-3D-Crane-Scene)
+
+A construction site built without a graphics engine: a controllable crane and truck, normal maps, shadows, reflections, day and night. C++17, OpenGL 3.3, GLSL, GLFW, CMake.
+
 ### PyGame-DOOM-1993 / 2.5D Shooter
 
 **2022 - 2025** · [GitHub](https://github.com/coder-smookki/PyGame-DOOM-1993)
 
-Python and Pygame personal project with ray casting, textures, sprites, collisions, weapons and sound. Other personal projects include an [Alice skill built at an ITMO hackathon](https://github.com/coder-smookki/YandexSkill_ITMO).
+Python and Pygame personal project with ray casting, textures, sprites, collisions, weapons and sound. Other personal projects include an [Alice skill built at an ITMO hackathon](https://github.com/coder-smookki/YandexSkill_ITMO), a [JavaFX network monitor](https://github.com/coder-smookki/NetMonitorJavaFX) and a [Ren'Py game](https://github.com/coder-smookki/Everlasting-Voenmeh).
 
 ## Skills
 
@@ -208,15 +230,15 @@ Python and Pygame personal project with ray casting, textures, sprites, collisio
 
 **AI-assisted development:** Claude Code, Codex, task decomposition for agents, multi-agent runs, prompts and context, generated-code reviews, automated testing and A/B tests.
 
-**Java:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JAX-RS, Maven / Gradle, JUnit.
+**Java:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JAX-RS, Maven / Gradle, JUnit, JavaFX.
 
 **Mobile:** Kotlin, Jetpack Compose, Ktor, Swift, SwiftUI / UIKit, Flutter / Dart, Riverpod / Bloc / Provider / Dio.
 
 **Web:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, TanStack Query, Zustand, Fastify, Express, Playwright.
 
-**Games:** Godot 4, GDScript, Pygame, ray casting.
+**Games and graphics:** Godot 4, GDScript, Pygame, Ren'Py, OpenGL, GLSL, GLFW, ray casting.
 
-**Other languages:** Go, C++, C - syntax, algorithms and procedural programming. Familiar with Gin, Fiber, Qt, STL, POSIX, SDL2.
+**Other languages:** Go (chi, pgx, NATS), C++17 (OpenGL, CMake), C - algorithms and procedural programming. Familiar with Gin, Fiber, Qt, STL, POSIX, SDL2.
 
 **Data and DevOps:** PostgreSQL / pgvector, MySQL, SQLite, MongoDB, Redis; SQL, indexes, migrations; Docker, Docker Compose, Git / GitHub, CI/CD, Linux, Nginx, Postman / Swagger.
 

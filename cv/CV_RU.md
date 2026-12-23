@@ -35,7 +35,7 @@
 - Подключил интернет-эквайринг Т-Банка и кассовый аппарат с фискализацией чеков. В мае 2026 года выпустил приложение в App Store и RuStore.
 - Настроил работу команды в GitHub: ветки, ревью, CI/CD на GitHub Actions и автотесты.
 
-**Стек:** Python, MySQL, Kotlin, Swift, Java, JavaScript, Docker, GitHub Actions.
+**Стек:** Python, FastAPI, SQLAlchemy, MySQL, Redis, React, TypeScript, Kotlin, Swift, SwiftUI, Java, JavaScript, Docker, GitHub Actions.
 
 ### IT-специалист / TANA HOMITZ
 
@@ -76,6 +76,22 @@
 - Сопроводил 8 команд: помогал с постановкой задачи и архитектурой, проводил ревью кода и готовил участников к защите.
 
 ## Хакатоны и кейс-чемпионаты
+
+### NeuroArt / Демостенд и визуализация
+
+**Декабрь 2026** · ГУАП · Команда AIst · [GitHub](https://github.com/coder-smookki/GUAP_Hackathon_2026)
+
+«Прилив» превращает ЭЭГ в видео и звук: альфа- и бета-ритмы управляют волной и аккордом. Сделал демостенд, визуализацию решения и развёртывание; модели и обработку данных делала Арина Васильева.
+
+**Стек:** Next.js, React, TypeScript, Zustand, Docker, Caddy.
+
+### Хантатон 2026 / Разработчик
+
+**Ноябрь 2026** · Команда KAI · кейс «Симулятор телематики» · [GitHub](https://github.com/coder-smookki/Telemetry-Hantathon-2026)
+
+Transit Lab сверяет трек ГЛОНАСС/GPS автобуса с трассой, остановками и расписанием, находит сходы с маршрута и выносит по рейсу вердикт «Зачёт» или «Незачёт» с причинами.
+
+**Стек:** Go, chi, PostgreSQL, NATS, TypeScript, Playwright, Docker.
 
 ### Godot GameJam Военмех 2026 / Разработчик / 1-е место
 
@@ -172,7 +188,7 @@ Mini App и бот в мессенджере MAX для обращений жи�
 
 **2026 - настоящее время** · Open source · Apache-2.0 · [GitHub](https://github.com/Funora-Develop/Funora)
 
-Проектирую спецификацию и эталонную реализацию на Python. Общий контракт для моделей, событий и ошибок; общие тестовые векторы для всех SDK. Единая модель: `Client`, сервисы, события, роутер и фильтры. Планируются TS/JS, Java, .NET, C++ и C. Стадия проекта - проектирование; опубликованного пакета пока нет.
+Проектирую спецификацию и эталонную реализацию на Python. Общий контракт для моделей, событий и ошибок; общие тестовые векторы для всех SDK. Единая модель: `Client`, сервисы, события, роутер и фильтры. Планируются TS/JS, Java, .NET, C++ и C. Проект в статусе draft: в Python-версии работают 33 операции, опубликованного пакета пока нет.
 
 ### Habit+ / Мини-приложение и бот в MAX
 
@@ -192,11 +208,17 @@ Mini App и бот в мессенджере MAX для обращений жи�
 
 Выполнил тестовое задание на позицию разработчика и получил оффер.
 
+### Подъёмный кран / 3D-сцена на OpenGL
+
+**Ноябрь 2026** · Курсовая работа · [GitHub](https://github.com/coder-smookki/OpenGL-3D-Crane-Scene)
+
+Строительная площадка без графического движка: управляемые кран и грузовик, карты нормалей, тени, отражения, смена дня и ночи. C++17, OpenGL 3.3, GLSL, GLFW, CMake.
+
 ### PyGame-DOOM-1993 / 2.5D-шутер
 
 **2022 - 2025** · [GitHub](https://github.com/coder-smookki/PyGame-DOOM-1993)
 
-Пет-проект на Python и Pygame: ray casting, текстуры, спрайты, коллизии, оружие и звук. Среди других пет-проектов - [навык для Алисы с хакатона ИТМО](https://github.com/coder-smookki/YandexSkill_ITMO).
+Пет-проект на Python и Pygame: ray casting, текстуры, спрайты, коллизии, оружие и звук. Среди других пет-проектов - [навык для Алисы с хакатона ИТМО](https://github.com/coder-smookki/YandexSkill_ITMO), [монитор сети на JavaFX](https://github.com/coder-smookki/NetMonitorJavaFX) и [игра на Ren'Py](https://github.com/coder-smookki/Everlasting-Voenmeh).
 
 ## Навыки
 
@@ -208,15 +230,15 @@ Mini App и бот в мессенджере MAX для обращений жи�
 
 **Разработка с ИИ:** Claude Code, Codex, декомпозиция задач для агентов, мультиагентные прогоны, промпты и контекст, ревью сгенерированного кода, проверка автотестами и A/B-тестами.
 
-**Java:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JAX-RS, Maven / Gradle, JUnit.
+**Java:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JAX-RS, Maven / Gradle, JUnit, JavaFX.
 
 **Mobile:** Kotlin, Jetpack Compose, Ktor, Swift, SwiftUI / UIKit, Flutter / Dart, Riverpod / Bloc / Provider / Dio.
 
 **Веб:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, TanStack Query, Zustand, Fastify, Express, Playwright.
 
-**Игры:** Godot 4, GDScript, Pygame, ray casting.
+**Игры и графика:** Godot 4, GDScript, Pygame, Ren'Py, OpenGL, GLSL, GLFW, ray casting.
 
-**Другие языки:** Go, C++, C - синтаксис, алгоритмы и процедурное программирование. Знаком с Gin, Fiber, Qt, STL, POSIX, SDL2.
+**Другие языки:** Go (chi, pgx, NATS), C++17 (OpenGL, CMake), C - алгоритмы и процедурное программирование. Знаком с Gin, Fiber, Qt, STL, POSIX, SDL2.
 
 **Базы и DevOps:** PostgreSQL / pgvector, MySQL, SQLite, MongoDB, Redis; SQL, индексы, миграции; Docker, Docker Compose, Git / GitHub, CI/CD, Linux, Nginx, Postman / Swagger.
 
