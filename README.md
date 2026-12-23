@@ -14,10 +14,10 @@
 
 ## Кирилл Ильин
 
-**Fullstack-разработчик · AI Developer · Мобильный разработчик**<br />
+**T-shaped инженер · Python и бэкенд · AI · мобильная разработка**<br />
 Санкт-Петербург, Россия
 
-Пишу бэкенд на Python, собираю AI-системы и выпускаю мобильные приложения. Сооснователь **[F-Rent](https://f-rent.ru/)** и основатель IT-агентства **Lumnex**. Работаю с продуктом целиком: от бизнес-логики и интеграций до интерфейса и релиза.
+Пишу бэкенд на Python, собираю AI-системы, выпускаю мобильные приложения и делаю игры. Работаю в **[АО «Газстройпром»](https://gsprom.ru/)**. Сооснователь **[F-Rent](https://f-rent.ru/)** и основатель IT-агентства **Lumnex**. Работаю с продуктом целиком: от бизнес-логики и интеграций до интерфейса и релиза.
 
 <p><sub>В коде люблю ясную архитектуру. В дизайне - графит, спокойные акценты и внимание к деталям.</sub></p>
 
@@ -55,7 +55,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg" />
-    <img src="assets/stack.svg" width="100%" alt="Backend: Python, FastAPI, Django, aiogram. AI: LangGraph, RAG, Qdrant, Ollama. Mobile: Kotlin, Swift, Flutter. Infrastructure: PostgreSQL, MySQL, Docker, Linux, GitHub Actions." />
+    <img src="assets/stack.svg" width="100%" alt="Backend: Python, FastAPI, Django, aiogram. AI: LangGraph, RAG, Qdrant, Ollama. Mobile and games: Kotlin, Swift, Flutter, Godot. Infrastructure: PostgreSQL, MySQL, Docker, Linux, GitHub Actions." />
   </picture>
 </p>
 
@@ -63,12 +63,13 @@
 
 | Проект | Что внутри |
 | :--- | :--- |
-| **[Сквор](https://github.com/coder-smookki/NuclearItHack)** | Расшифровка разговоров на Android без сети: текст, говорящие, временные метки и протокол. 1-е место на Nuclear IT Hack 2026. |
+| **[MAKE A ERROR](https://github.com/coder-smookki/Godot-GameJam-Voenmeh-2026)** | Сюжетная 2D-игра: вирус 404 в корпусе, пять этажей с боссами, пять концовок. Godot 4, GDScript, сборки для Windows и macOS. 1-е место на Godot GameJam Военмех 2026. |
+| **[Сквор](https://github.com/coder-smookki/Transcriptor-NuclearHack-2026)** | Расшифровка разговоров на Android без сети: текст, говорящие, временные метки и протокол. 1-е место на Nuclear IT Hack 2026. |
 | **[КСТ Визор](https://github.com/coder-smookki/AIst-CyberHack102)** | AR-помощник обходчика оборудования: распознавание узлов и дефектов в реальном времени, датчики, правила и отчёты. Flutter, FastAPI, ONNX. Кибер 102, 2026. |
 | **[AIst](https://github.com/coder-smookki/GSP-Project-AIst)** | ИИ-поиск по корпоративным регламентам на собственных серверах. 1-е место в IT-направлении PRO СТРОЙ 4.0. |
 | **[Подбор контрагентов](https://github.com/coder-smookki/RLT.hack-404LossNotFound)** | Подбор поставщиков для закупок: гибридный поиск и ранжировщик nnPU35. 6-е место из 19 на RLT.hack 2026. |
 | **[ДомПульс](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon-2026)** | Mini App и бот в MAX для обращений жильцов: отчёт о работах связан с конкретными пунктами. Хакатон VK Education и MAX 2026. |
-| **[Habit+](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon)** | Мини-приложение и бот в MAX: персонаж растёт за задачи, цели и «Помодоро». Хакатон VK Education и MAX 2025. |
+| **[Habit+](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon-2025)** | Мини-приложение и бот в MAX: персонаж растёт за задачи, цели и «Помодоро». Хакатон VK Education и MAX 2025. |
 | **[PyGame-DOOM-1993](https://github.com/coder-smookki/PyGame-DOOM-1993)** | 2.5D-шутер на Python: ray casting, текстуры, спрайты, коллизии и звук. |
 | **[SMK Dealership](https://github.com/coder-smookki/website-dealership)** | Веб-платформа автосалона: объявления, модерация, заявки и панель управления. |
 | **[SSD / Видеоконференции](https://github.com/coder-smookki/Hackathon-SSD-2024)** | Платформа видеосвязи с входом через Telegram WebApp. 2-е место на Хантатоне-2025. |
@@ -89,6 +90,7 @@
 
 ## 05 / За пределами репозиториев
 
+- **Godot GameJam Военмех 2026** - 1-е место, игра «MAKE A ERROR, and you’re an error».
 - **Nuclear IT Hack 2026** - 1-е место, команда Mugsize, проект «Сквор».
 - **PRO СТРОЙ 4.0, 2026** - 1-е место в IT-направлении, Team Lead команды AIst.
 - **RLT.hack 2026** - 6-е место из 19, команда 404: Loss not found.

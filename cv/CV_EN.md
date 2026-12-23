@@ -2,14 +2,22 @@
 
 # Kirill Ilyin
 
-**Fullstack Developer / AI Developer / Mobile Developer**
+**T-shaped engineer: Python and backend, AI, mobile, web, games**
 
 Saint Petersburg, Russia · +7 951 981-30-33<br />
 [smookki@yandex.ru](mailto:smookki@yandex.ru) · [Telegram: @smokkkkiiii](https://t.me/smokkkkiiii) · [GitHub: coder-smookki](https://github.com/coder-smookki)
 
-I build Python backends and mobile applications with Kotlin, Swift and Flutter. Co-founder of F-Rent, an item rental marketplace, with app releases on the App Store and RuStore. In 2026, I led the team that won first place in the IT track of PRO STROY 4.0 and won first place at Nuclear IT Hack 2026. Founder of the Lumnex IT agency.
+Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore, and founder of the Lumnex IT agency. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
 
 ## Experience
+
+### Developer / Gazstroyprom JSC
+
+**Present** · Saint Petersburg · [gsprom.ru](https://gsprom.ru/)
+
+- Developed an employee file-sharing service in April - May 2026: uploads, access permissions, external links, DLP checks and antivirus scanning for every file.
+
+**Stack:** Python, TypeScript.
 
 ### Founder / Lumnex IT Agency
 
@@ -61,14 +69,6 @@ I build Python backends and mobile applications with Kotlin, Swift and Flutter. 
 
 **Stack:** Python, MAX Bot API, maxo.
 
-### Developer / Gazstroyprom
-
-**April - May 2026** · [gsprom.ru](https://gsprom.ru/)
-
-- Developed an employee file-sharing service with uploads, access permissions, external links, DLP checks and antivirus scanning for every file.
-
-**Stack:** Python, TypeScript.
-
 ### Mentor / Khantathon, Junior Track
 
 **2024 - Present** · Surgut, Khanty-Mansi Autonomous Okrug
@@ -77,9 +77,19 @@ I build Python backends and mobile applications with Kotlin, Swift and Flutter. 
 
 ## Hackathons and Case Competitions
 
+### Godot GameJam Voenmeh 2026 / Developer / First Place
+
+**November 2026** · Saint Petersburg · team of 4 · [GitHub](https://github.com/coder-smookki/Godot-GameJam-Voenmeh-2026)
+
+- Made "MAKE A ERROR, and you're an error", a side-view 2D story game with five floors and bosses, a final rooftop fight, five endings, voice acting and four difficulty levels.
+- Wrote all of the game code and 88 tests: saves, mini-games, dialogues and boss fights.
+- Set up GitHub Actions checks, Windows `.exe` and macOS `.dmg` builds, and releases.
+
+**Stack:** Godot 4.7, GDScript, gdtoolkit, GitHub Actions.
+
 ### Nuclear IT Hack 2026 / Developer / First Place
 
-**November 2026** · Team Mugsize · "Neuro-stenographer" case (Hex.team) · [GitHub](https://github.com/coder-smookki/NuclearItHack)
+**November 2026** · Team Mugsize · "Neuro-stenographer" case (Hex.team) · [GitHub](https://github.com/coder-smookki/Transcriptor-NuclearHack-2026)
 
 - Built Skvor, an Android app that transcribes conversations entirely offline: the app has no `INTERNET` permission and all models ship inside the APK.
 - Speech recognition (GigaAM v3), speaker diarization, timestamps, a JSON file and a meeting summary from the on-device Qwen3-0.6B language model.
@@ -166,7 +176,7 @@ Designing the specification and Python reference implementation. Shared contract
 
 ### Habit+ / Mini App and Bot in MAX
 
-**November 2025** · VK Education and MAX hackathon · [GitHub](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon)
+**November 2025** · VK Education and MAX hackathon · [GitHub](https://github.com/coder-smookki/VkEducation-and-MessangerMax-Hackathon-2025)
 
 Productivity as a game: a character grows with completed tasks, goals and Pomodoro sessions. Python, FastAPI, PostgreSQL, Redis, React.
 
@@ -190,19 +200,25 @@ Python and Pygame personal project with ray casting, textures, sprites, collisio
 
 ## Skills
 
-**Python - primary language:** FastAPI, Django / DRF, Flask / Starlette, aiogram, python-telegram-bot, vkbottle / vk_api, MAX Bot API, MOEX ISS API, maxo, discord.py, SQLAlchemy, Alembic, Pydantic, asyncio, aiohttp, Celery, Redis-py, requests, httpx, BeautifulSoup, Scrapy, NumPy, Pandas, Matplotlib, scikit-learn, OpenCV, Pillow, pytest, Poetry, Ruff, PyQt6, Pygame.
+**Python - primary language:** FastAPI, Django / DRF, Flask / Starlette, aiogram, python-telegram-bot, vkbottle / vk_api, MAX Bot API, MOEX ISS API, maxo, discord.py, SQLAlchemy, Alembic, Pydantic, asyncio, aiohttp, Celery, Redis-py, requests, httpx, BeautifulSoup, Scrapy, NumPy, Pandas, Matplotlib, scikit-learn, OpenCV, Pillow, pytest, Poetry, Ruff, mypy, PyQt6, Pygame.
 
-**LLMs and agents:** LangGraph, RAG, Adaptive / Corrective RAG, multi-agent graphs, Qdrant, dense + BM25 + RRF, reranking, Ollama, Chainlit, OpenLIT / OpenTelemetry, Prefect.
+**LLMs and agents:** LangGraph, LangChain, RAG, Adaptive / Corrective RAG, multi-agent graphs, Qdrant, dense + BM25 + RRF, reranking, Ollama, Chainlit, OpenLIT / OpenTelemetry, Prefect, llama.cpp.
+
+**Computer vision and speech:** ONNX Runtime, YOLO, RF-DETR, OpenCV, RapidOCR, sherpa-onnx, GigaAM, Silero VAD.
 
 **AI-assisted development:** Claude Code, Codex, task decomposition for agents, multi-agent runs, prompts and context, generated-code reviews, automated testing and A/B tests.
 
 **Java:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JAX-RS, Maven / Gradle, JUnit.
 
-**Mobile:** Kotlin, Jetpack Compose, Ktor, Swift, SwiftUI / UIKit, Flutter / Dart, Bloc / Provider / Dio.
+**Mobile:** Kotlin, Jetpack Compose, Ktor, Swift, SwiftUI / UIKit, Flutter / Dart, Riverpod / Bloc / Provider / Dio.
 
-**Other languages:** JavaScript / TypeScript, Go, C++, C - syntax, algorithms and procedural programming. Familiar with Express, React, Gin, Fiber, Qt, STL, POSIX, SDL2.
+**Web:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, TanStack Query, Zustand, Fastify, Express, Playwright.
 
-**Data and DevOps:** PostgreSQL, MySQL, SQLite, MongoDB, Redis; SQL, indexes, migrations; Docker, Docker Compose, Git / GitHub, CI/CD, Linux, Nginx, Postman / Swagger.
+**Games:** Godot 4, GDScript, Pygame, ray casting.
+
+**Other languages:** Go, C++, C - syntax, algorithms and procedural programming. Familiar with Gin, Fiber, Qt, STL, POSIX, SDL2.
+
+**Data and DevOps:** PostgreSQL / pgvector, MySQL, SQLite, MongoDB, Redis; SQL, indexes, migrations; Docker, Docker Compose, Git / GitHub, CI/CD, Linux, Nginx, Postman / Swagger.
 
 **Tools and languages:** Figma, Photoshop, MS Office. Russian - native; English - A1.
 
@@ -228,4 +244,4 @@ Theory and practical training in developing voice-assistant applications as part
 
 ---
 
-<sub>Updated 16 November 2026. Experience and results are based on the supplied CV; 2025-2026 hackathons were checked against their public repositories.</sub>
+<sub>Updated 23 December 2026.</sub>
