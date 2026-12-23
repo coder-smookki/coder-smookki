@@ -7,7 +7,7 @@
 Saint Petersburg, Russia · +7 951 981-30-33<br />
 [smookki@yandex.ru](mailto:smookki@yandex.ru) · [Telegram: @smokkkkiiii](https://t.me/smokkkkiiii) · [GitHub: coder-smookki](https://github.com/coder-smookki)
 
-Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore, and founder of the Lumnex IT agency. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
+Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
 
 ## Experience
 
@@ -18,13 +18,6 @@ Python and backend are my core; I also build AI systems, mobile apps with Kotlin
 - Developed an employee file-sharing service in April - May 2026: uploads, access permissions, external links, DLP checks and antivirus scanning for every file.
 
 **Stack:** Python, TypeScript.
-
-### Founder / Lumnex IT Agency
-
-**June 2026 - Present**
-
-- Deliver IT projects for businesses, public-sector organisations and individual clients, from analysing client processes to launching the product.
-- Build a service that matches an uploaded CV with leads and job opportunities on popular platforms.
 
 ### Co-founder and CEO / F-Rent
 
