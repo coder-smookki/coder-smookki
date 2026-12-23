@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
 <title id="title">coder-smookki / Kirill Ilyin</title>
-<desc id="desc">Python, AI and mobile developer. Graphite editorial layout with the original dusty-rose BMW photograph.</desc>
+<desc id="desc">T-Shaped Engineer. Graphite editorial layout with the original dusty-rose BMW photograph.</desc>
 <defs>
   <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#171B24"/><stop offset="1" stop-color="#0B0E14"/></linearGradient>
   <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#272A34" stroke-width=".4"/></pattern>
@@ -11,7 +11,7 @@
 <path d="M51 73H85" stroke="#C6A1AC" stroke-width="3"/>
 <text x="100" y="78" fill="#C6A1AC" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3.5">KIRILL ILYIN</text>
 <text x="49" y="177" fill="#F3EEF0" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.5">coder-smookki</text>
-<text x="52" y="225" fill="#B9BBC5" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="2">PYTHON / AI / MOBILE</text>
+<text x="52" y="225" fill="#B9BBC5" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="2">T-Shaped Engineer</text>
 <path d="M52 274H335" stroke="#50505B"/>
 <path d="M52 274H142" stroke="#C6A1AC" stroke-width="2"/>
 <text x="52" y="352" fill="#858996" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2.5">SAINT PETERSBURG / RUSSIA</text>

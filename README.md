@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="coder-smookki - Кирилл Ильин. Python, AI и мобильная разработка. BMW в пыльно-розовом цвете." />
+  <img src="assets/banner.svg" width="100%" alt="coder-smookki - Кирилл Ильин. T-Shaped Engineer. BMW в пыльно-розовом цвете." />
 </p>
 
 <p align="center"><b>Резюме по должностям</b></p>
