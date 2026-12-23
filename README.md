@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="cv/CV_RU.md"><img src="assets/cv-ru.svg" width="148" height="38" alt="Резюме на русском" /></a>
+  <a href="cv/Kirill_Ilyin_CV_RU.pdf"><img src="assets/cv-ru.svg" width="148" height="38" alt="Резюме на русском" /></a>
   &nbsp;
-  <a href="cv/CV_EN.md"><img src="assets/cv-en.svg" width="148" height="38" alt="CV in English" /></a>
+  <a href="cv/Kirill_Ilyin_CV_EN.pdf"><img src="assets/cv-en.svg" width="148" height="38" alt="CV in English" /></a>
   &nbsp;
   <a href="https://t.me/smokkkkiiii"><img src="assets/telegram.svg" width="148" height="38" alt="Написать в Telegram" /></a>
   &nbsp;
@@ -109,5 +109,5 @@
 </p>
 
 <p align="center">
-  <sub>CV: <a href="cv/CV_RU.md">Русский</a> · <a href="cv/CV_EN.md">English</a> &nbsp; | &nbsp; PDF: <a href="cv/Kirill_Ilyin_CV_RU.pdf">RU</a> · <a href="cv/Kirill_Ilyin_CV_EN.pdf">EN</a></sub>
+  <sub>Подробная версия: <a href="cv/CV_RU.md">Русский</a> · <a href="cv/CV_EN.md">English</a> &nbsp; | &nbsp; PDF: <a href="cv/Kirill_Ilyin_CV_RU.pdf">RU</a> · <a href="cv/Kirill_Ilyin_CV_EN.pdf">EN</a></sub>
 </p>

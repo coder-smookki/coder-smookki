@@ -1,13 +1,13 @@
-<p><a href="../README.md">← Профиль</a> · <a href="CV_EN.md">English</a> · <a href="Kirill_Ilyin_CV_RU.pdf">Скачать PDF</a></p>
+<p><a href="../README.md">← Профиль</a> · <a href="CV_EN.md">English</a> · <a href="Kirill_Ilyin_CV_RU.pdf">Краткая версия, PDF</a></p>
 
 # Ильин Кирилл
 
-**T-shaped инженер: Python и бэкенд, AI, мобильная разработка, веб, игры**
+**Fullstack-разработчик, Python**
 
 Санкт-Петербург, Россия · +7 951 981-30-33<br />
 [smookki@yandex.ru](mailto:smookki@yandex.ru) · [Telegram: @smokkkkiiii](https://t.me/smokkkkiiii) · [GitHub: coder-smookki](https://github.com/coder-smookki)
 
-Моя основа - Python и бэкенд; кроме них делаю AI-системы, мобильные приложения на Kotlin, Swift и Flutter, веб-интерфейсы и игры на Godot. Работаю в АО «Газстройпром». Сооснователь маркетплейса аренды F-Rent, приложение вышло в App Store и RuStore. В 2026 году занял 1-е место на Godot GameJam Военмех и Nuclear IT Hack и руководил командой, занявшей 1-е место в IT-направлении PRO СТРОЙ 4.0.
+T-shaped инженер. Моя основа - Python и бэкенд; кроме них делаю AI-системы, мобильные приложения на Kotlin, Swift и Flutter, веб-интерфейсы и игры на Godot. Работаю в АО «Газстройпром». Сооснователь маркетплейса аренды F-Rent, приложение вышло в App Store и RuStore. В 2026 году занял 1-е место на Godot GameJam Военмех и Nuclear IT Hack и руководил командой, занявшей 1-е место в IT-направлении PRO СТРОЙ 4.0.
 
 ## Опыт
 

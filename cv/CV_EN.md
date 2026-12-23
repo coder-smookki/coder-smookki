@@ -1,13 +1,13 @@
-<p><a href="../README.md">← Profile</a> · <a href="CV_RU.md">Русский</a> · <a href="Kirill_Ilyin_CV_EN.pdf">Download PDF</a></p>
+<p><a href="../README.md">← Profile</a> · <a href="CV_RU.md">Русский</a> · <a href="Kirill_Ilyin_CV_EN.pdf">Short version, PDF</a></p>
 
 # Kirill Ilyin
 
-**T-shaped engineer: Python and backend, AI, mobile, web, games**
+**Fullstack Developer, Python**
 
 Saint Petersburg, Russia · +7 951 981-30-33<br />
 [smookki@yandex.ru](mailto:smookki@yandex.ru) · [Telegram: @smokkkkiiii](https://t.me/smokkkkiiii) · [GitHub: coder-smookki](https://github.com/coder-smookki)
 
-Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
+T-shaped engineer. Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
 
 ## Experience
 
