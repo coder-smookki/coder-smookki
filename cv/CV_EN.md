@@ -5,19 +5,21 @@
 **Fullstack Developer, Python**
 
 Saint Petersburg, Russia · +7 951 981-30-33<br />
+Remote preferred; hybrid or office in Saint Petersburg; open to relocation<br />
 [smookki@yandex.ru](mailto:smookki@yandex.ru) · [Telegram: @smokkkkiiii](https://t.me/smokkkkiiii) · [GitHub: coder-smookki](https://github.com/coder-smookki)
 
 T-shaped engineer. Python and backend are my core; I also build AI systems, mobile apps with Kotlin, Swift and Flutter, web interfaces and Godot games. I work at Gazstroyprom JSC. Co-founder of F-Rent, an item rental marketplace released on the App Store and RuStore. In 2026, I won first place at Godot GameJam Voenmeh and Nuclear IT Hack and led the team that won first place in the IT track of PRO STROY 4.0.
 
 ## Experience
 
-### Developer / Gazstroyprom JSC
+### Chief Expert (IT specialist) / Gazstroyprom JSC
 
-**Present** · Saint Petersburg · [gsprom.ru](https://gsprom.ru/)
+**October 2026 - Present** · Saint Petersburg · [gsprom.ru](https://gsprom.ru/)
 
-- Developed an employee file-sharing service in April - May 2026: uploads, access permissions, external links, DLP checks and antivirus scanning for every file.
+- Redesigned, fully optimised and rebuilt the company's internal SharePoint website.
+- Earlier, in April - May 2026, developed a file-sharing service for the company: uploads, access permissions, external links, DLP checks and antivirus scanning for every file.
 
-**Stack:** Python, TypeScript.
+**Stack:** SharePoint, Python, TypeScript.
 
 ### Co-founder and CEO / F-Rent
 
